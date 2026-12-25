@@ -1476,6 +1476,7 @@ function init() {
   }
 
   switchMode('sorting');
+  doGenerate();
 
   log('AlgoViz Pro v2 ready. Shortcuts: Space=play/pause · R=reset · G=generate · ←→=step · 1/2/3=mode', 'info');
   setTimeout(() => toast('Welcome to AlgoViz Pro! Press Space to start.', 'info'), 2000);
